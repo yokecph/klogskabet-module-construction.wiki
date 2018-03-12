@@ -8,7 +8,7 @@ When booting up an iDisplay for the first time (i.e. when plugging it in), it’
 
 1. Exit this video by pressing the *Back* button on the back of the iDisplay.
 2. You should get a password prompt, and the default password should be displayed under it (typically it’s `11223344`). Use code that to get out of video mode, and into Pulse Player’s settings panel.
-3. In PulsePlayer’s settings, turn *Auto start Pulse Player* to ****OFF.**
+3. In PulsePlayer’s settings, turn *Auto start Pulse Player* to **OFF.**
 4. Tap *Exit Pulse Player* to get to the home screen.
 
 # Configure WiFi, sound, and screen orientation
@@ -63,12 +63,12 @@ Later versions might work just as well, but these have not been tested.
 7. Make sure *Show web fonts* is ON.
 8. Go to the *General* section.
   1. Tap *Set a Homepage* and set it to ***Custom*** and enter this address:
-    `**http://klogskabet.yoke.dk/system/screenmodule/**`
+    **`http://klogskabet.yoke.dk/system/screenmodule/`**
   2. Tap *Top Sites* and set it to ***Hide***. Also, turn **OFF** all the options under *Additional content.*
   3. Tap *History* and set it to ***Hide.***
 9. Tap the back arrow in the upper left corner to get out the settings.
 10. Enter the following address in Firefox, which gives access to under-the-hood settings:
-  `**about:config**`
+  **`about:config`**
   (don’t write “http://” or anything).
 11. Tap the star icon to create a bookmark for this page, just in case.
 12. Use the search function to find the following configuration values, and set them as described:
@@ -98,7 +98,7 @@ For this next part, you’ll temporarily need to use a Google account, such as a
 3. On the *Google services* screen, **UNCHECK** all options.
 4. On the *Set up payment info* screen simply tap **Not now** (lower left corner).
 5. You’ll be asked again to agree to Google’s terms of service. **Uncheck** the *Keep me up to date* checkbox, but otherwise tap **Accept**. (You will still receive an email from Google, saying a device has been connected to your account.)
-6. Search for the phrase `**auto start no root**`. You should find an app called **AutoStart - No root** from Guro Labs. Its icon looks like this: 
+6. Search for the phrase **`auto start no root`**. You should find an app called **AutoStart - No root** from Guro Labs. Its icon looks like this: 
    [[/images/screen/autostart.png|AutoStart icon]]
 
 7. Tap it, and install it.
@@ -141,6 +141,6 @@ Once the iDisplay and Firefox has started up, it’s time to do the final settin
 1. Use the 4-finger unlock gesture described in the Service Manual to show the unlock keypad.
 2. Use the code `0000` (the default passcode) to get to the screen module settings.
 3. Set the *Device ID*. The name can only contain letters a-z, digits 0-9, hyphens and underscores, and it is not case-sensitive. The ID is what is used in the CMS to assign content to the display module. You can either create the display module device in the CMS first (and fill it its name on the device), or you can set up the device and then create a device in the CMS with the same name. The name on the module just has to match one in the CMS.
-4. ***Recommended****:* Change the unlock passcode to a different 4-digit code than `0000`.
+4. **Recommended:** Change the unlock passcode to a different 4-digit code than `0000`.
 5. Tap *Start*, and the module should load the content assigned to it in the CMS, if any.
 

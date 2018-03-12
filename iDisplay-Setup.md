@@ -99,6 +99,7 @@ For this next part, you’ll temporarily need to use a Google account, such as a
 4. On the *Set up payment info* screen simply tap **Not now** (lower left corner).
 5. You’ll be asked again to agree to Google’s terms of service. **Uncheck** the *Keep me up to date* checkbox, but otherwise tap **Accept**. (You will still receive an email from Google, saying a device has been connected to your account.)
 6. Search for the phrase **`auto start no root`**. You should find an app called **AutoStart - No root** from Guro Labs. Its icon looks like this: 
+   
    [[/images/screen/autostart.png|AutoStart icon]]
 
 7. Tap it, and install it.

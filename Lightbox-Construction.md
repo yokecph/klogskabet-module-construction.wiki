@@ -72,7 +72,8 @@ As mentioned, the following instructions assume that the exact items on the list
 10. Place the box on the display module, and mark where holes need to be drilled for the the pins, then carefully drill those holes slightly bigger than the nails.
 11. The lightbox should now fit snugly on the back of the display module, using the pins to align itself.
 12. Place the diffuser panel between the box and the display module, so it fits in the nothes on the box's lip.
-13. Use brackets or small metal straps on the sides of the box and module to hold the module in place.
+13. Use brackets or small metal straps on the sides of the box and module to hold the module in place. 
+    
     [[/images/lightbox/brackets.jpg|Brackets]]
 
 And you're done!

@@ -23,6 +23,9 @@ Additionally, the laser-cut screen module front panel and brackets should be pre
 - Hacksaw blade
 - Cable ties and cable tie pads
 
+# iDisplay setup
+See [this guide](https://github.com/yokecph/klogskabet-module-construction/wiki/iDisplay-Setup).
+
 # Module assembly
 
 [[/images/screen/verso.png|Component placement]]
@@ -33,9 +36,9 @@ Additionally, the laser-cut screen module front panel and brackets should be pre
    **Note:** The inner edges of the cutout for the screen should be sanded and painted.
 5. Once the paint has dried, place and glue the side-brackets in place on the back of the front panel. Use the screen to ensure proper placement.
 6. From here, there are a few ways to go about fixing the display to the back of the panel. Due to the display's shape, the choice of screen attachment is left to the reader. Some options could be.
-  1. Small clamps can be used on either side of the display to hold it against the panel.
-  2. A larger board or metal bands can be attached across the back of the display
-  3. The display can _technically_ be glued in place, although this is of course a drastic, warranty-voiding way to go.
+    1. Small clamps can be used on either side of the display to hold it against the panel.
+    2. A larger board or metal bands can be attached across the back of the display
+    3. The display can _technically_ be glued in place, although this is of course a drastic, warranty-voiding way to go.
 8. Regardless of how the display is attached **make sure it's right way up**. The lower bezel of the display is slightly wider/taller than the top bezel.
 7. It's recommended to attach its power cable to something (e.g. with cable ties), so its weight isn't carried by the power plug when hanging free.
 

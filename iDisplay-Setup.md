@@ -40,46 +40,47 @@ Later versions might work just as well, but these have not been tested.
 1. When you first start Firefox, you’ll get a few welcome screens promoting various features. Tap *Next* through these, and tap *Start browsing* if asked to add an account/log in to Firefox.
 2. Tap the menu icon (three vertical dots), and choose *Settings*.
 3. Under the *Privacy* section make the following changes:
-  1. *Remember logins*: **OFF.**
-  2. *Telemetry*: **OFF.**
-  3. *Crash Reporter*: **OFF.**
-  4. *Mozilla Location Service*: **OFF.**
-  5. *Firefox Health Report*: **OFF.**
+    1. *Remember logins*: **OFF.**
+    2. *Telemetry*: **OFF.**
+    3. *Crash Reporter*: **OFF.**
+    4. *Mozilla Location Service*: **OFF.**
+    5. *Firefox Health Report*: **OFF.**
 4. Last thing in the *Privacy* section is to turn *Clear private data on exit* **ON**. When turned on, the options in the pop-up dialog should be set as follows:
-  1. *Open tabs*: **CHECKED.**
-  2. *Browsing history*: **CHECKED.**
-  3. *Search history*: **CHECKED.**
-  4. *Downloads*: **CHECKED.**
-  5. *Form history*: **CHECKED.**
-  6. *Cookies & active logins*: LEAVE UNCHECKED.
-    (The name of this option is misleading, as it also applies to the JavaScript `localStorage` API, which is neither cookies or logins, but which is necessary for the Klogskabet software to function.)
-  7. *Cache*: LEAVE UNCHECKED.
-  8. *Offline website data*: LEAVE UNCHECKED.
-  9. *Site settings*: LEAVE UNCHECKED.
-  10. *Synced tabs*: **CHECKED.**
-  11. *Saved logins*: **CHECKED.**
+    1. *Open tabs*: **CHECKED.**
+    2. *Browsing history*: **CHECKED.**
+    3. *Search history*: **CHECKED.**
+    4. *Downloads*: **CHECKED.**
+    5. *Form history*: **CHECKED.**
+    6. *Cookies & active logins*: LEAVE UNCHECKED.
+        (The name of this option is misleading, as it also applies to the JavaScript `localStorage` API, which is neither cookies or logins, but which is necessary for the Klogskabet software to function.)
+    7. *Cache*: LEAVE UNCHECKED.
+    8. *Offline website data*: LEAVE UNCHECKED.
+    9. *Site settings*: LEAVE UNCHECKED.
+    10. *Synced tabs*: **CHECKED.**
+    11. *Saved logins*: **CHECKED.**
 5. Tap the *Set* button to save the settings.
 6. Go to the *Advanced* section, and turn *Restore tabs* **OFF.**
 7. Make sure *Show web fonts* is ON.
 8. Go to the *General* section.
-  1. Tap *Set a Homepage* and set it to ***Custom*** and enter this address:
-    **`http://klogskabet.yoke.dk/system/screenmodule/`**
-  2. Tap *Top Sites* and set it to ***Hide***. Also, turn **OFF** all the options under *Additional content.*
-  3. Tap *History* and set it to ***Hide.***
+    1. Tap *Set a Homepage* and set it to ***Custom*** and enter this address: 
+
+         **`http://klogskabet.yoke.dk/system/screenmodule/`** (the trailing forward slash is required!)
+    2. Tap *Top Sites* and set it to ***Hide***. Also, turn **OFF** all the options under *Additional content.*
+    3. Tap *History* and set it to ***Hide.***
 9. Tap the back arrow in the upper left corner to get out the settings.
 10. Enter the following address in Firefox, which gives access to under-the-hood settings:
-  **`about:config`**
-  (don’t write “http://” or anything).
+
+    **`about:config`** (don’t write “http://” or anything).
 11. Tap the star icon to create a bookmark for this page, just in case.
 12. Use the search function to find the following configuration values, and set them as described:
-  1. `browser.triple_click_selects_paragraph` toggle to **FALSE.**
-  2. `browser.ui.selection.distance` set to **0 (zero).**
-  3. `dom.select_events.enabled` toggle to **FALSE.**
-  4. `dom.select_events.textcontrols.enabled` toggle to **FALSE.**
-  5. `full-screen-api.allow-trusted-requests-only` toggle to **FALSE** (this one is very important!).
-  6. `full-screen-api.unprefix.enabled` toggle to **TRUE.**
-  7. `gestures.enable_single_finger_input` toggle to **FALSE.**
-  8. `layout.animation.prerender.viewport-ratio-limit-x` set to **2.0.**
+    1. `browser.triple_click_selects_paragraph` toggle to **FALSE.**
+    2. `browser.ui.selection.distance` set to **0 (zero).**
+    3. `dom.select_events.enabled` toggle to **FALSE.**
+    4. `dom.select_events.textcontrols.enabled` toggle to **FALSE.**
+    5. `full-screen-api.allow-trusted-requests-only` toggle to **FALSE** (this one is very important!).
+    6. `full-screen-api.unprefix.enabled` toggle to **TRUE.**
+    7. `gestures.enable_single_finger_input` toggle to **FALSE.**
+    8. `layout.animation.prerender.viewport-ratio-limit-x` set to **2.0.**
 13. Finally, from the menu, select *Quit* to ensure Firefox saves the settings. (Note the *Quit* menu item only appears if *Clear private data on exit* is turned on.)
 
 Open up Firefox, and verify that it:

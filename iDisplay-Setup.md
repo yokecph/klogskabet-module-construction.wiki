@@ -51,7 +51,7 @@ Later versions might work just as well, but these have not been tested.
     3. *Search history*: **CHECKED.**
     4. *Downloads*: **CHECKED.**
     5. *Form history*: **CHECKED.**
-    6. *Cookies & active logins*: LEAVE UNCHECKED.
+    6. *Cookies & active logins*: LEAVE UNCHECKED.  
         (The name of this option is misleading, as it also applies to the JavaScript `localStorage` API, which is neither cookies or logins, but which is necessary for the Klogskabet software to function.)
     7. *Cache*: LEAVE UNCHECKED.
     8. *Offline website data*: LEAVE UNCHECKED.
@@ -62,14 +62,12 @@ Later versions might work just as well, but these have not been tested.
 6. Go to the *Advanced* section, and turn *Restore tabs* **OFF.**
 7. Make sure *Show web fonts* is ON.
 8. Go to the *General* section.
-    1. Tap *Set a Homepage* and set it to ***Custom*** and enter this address: 
-
+    1. Tap *Set a Homepage* and set it to ***Custom*** and enter this address:  
          **`http://klogskabet.yoke.dk/system/screenmodule/`** (the trailing forward slash is required!)
     2. Tap *Top Sites* and set it to ***Hide***. Also, turn **OFF** all the options under *Additional content.*
     3. Tap *History* and set it to ***Hide.***
 9. Tap the back arrow in the upper left corner to get out the settings.
-10. Enter the following address in Firefox, which gives access to under-the-hood settings:
-
+10. Enter the following address in Firefox, which gives access to under-the-hood settings:  
     **`about:config`** (don’t write “http://” or anything).
 11. Tap the star icon to create a bookmark for this page, just in case.
 12. Use the search function to find the following configuration values, and set them as described:
@@ -96,7 +94,7 @@ For this next part, you’ll temporarily need to use a Google account, such as a
 
 1. Open the *Play Store* app.
 2. It’ll ask you to sign in, so sign in with your email and password. You’ll probably be asked to agree to terms of service, privacy policy, etc..
-3. On the *Google services* screen, **UNCHECK** all options.
+3. On the *Google services* screen, **UNCHECK all options**.
 4. On the *Set up payment info* screen simply tap **Not now** (lower left corner).
 5. You’ll be asked again to agree to Google’s terms of service. **Uncheck** the *Keep me up to date* checkbox, but otherwise tap **Accept**. (You will still receive an email from Google, saying a device has been connected to your account.)
 6. Search for the phrase **`auto start no root`**. You should find an app called **AutoStart - No root** from Guro Labs. Its icon looks like this: 
@@ -139,9 +137,8 @@ Verify that:
 
 Once the iDisplay and Firefox has started up, it’s time to do the final settings.
 
-
 1. Use the 4-finger unlock gesture described in the Service Manual to show the unlock keypad.
-2. Use the code `0000` (the default passcode) to get to the screen module settings.
+2. Use the code **`0000`** (the default passcode) to get to the screen module settings.
 3. Set the *Device ID*. The name can only contain letters a-z, digits 0-9, hyphens and underscores, and it is not case-sensitive. The ID is what is used in the CMS to assign content to the display module. You can either create the display module device in the CMS first (and fill it its name on the device), or you can set up the device and then create a device in the CMS with the same name. The name on the module just has to match one in the CMS.
 4. **Recommended:** Change the unlock passcode to a different 4-digit code than `0000`.
 5. Tap *Start*, and the module should load the content assigned to it in the CMS, if any.
